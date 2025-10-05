@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | NFT preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 300;
+      background-color: hsl(217, 54%, 11%);
+      color: hsl(215, 51%, 70%);
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    .attribution {
+      max-width: 298px;
+      margin: 6em auto 3em auto;
+      padding: 0 1em;
+      border: 1px solid hsl(215, 32%, 27%);
+      background-color: hsl(216, 50%, 16%);
+      border-radius: 10px;
+      box-shadow: 0 30px 0 20px hsl(216deg 75.77% 8.33%);
+    }
+    .card {
+      max-width: 300px;
+      margin: 1em 0em 1em 0em;
+      border-radius: 15px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .card img {
+      width: 100%;
+      display: block;
+      border-radius: 15px;
+    }
+    .name {
+      color: hsl(0, 0%, 100%);
+      font-weight: 600;
+      font-size: 1.2em;
+      margin-bottom: 0.5em;
+    }
+    .para {
+      line-height: 1.5em;
+      margin-bottom: 1em;
+    }
+     .tag {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      margin-bottom: 20px;
+      border-bottom: 1px solid hsl(215, 32%, 27%);
+      padding-bottom: 1em;
+    }
+
+    .tag div {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .tag .one{
+      color: hsl(178, 100%, 50%);
+    }
+    .creation {
+      display: flex;
+      color: white;
+      font-size: 0.9em;
+      margin: 1em 2em 2em 0;
+    }
+    span {
+      margin-right: 0.5em;
+      color: hsl(215, 51%, 70%);
+    }
+    .avatar {
+      border: 1px solid white;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      margin: 0 16px 2px 0; 
+    }
+    .two {
+      display: flex;
+      align-items: center;
+    } 
+    a {
+      text-decoration: none;
+      color: hsl(228, 45%, 44%);
+    }
+    a:hover {
+      color: hsl(228, 45%, 64%);
+    }     
+  </style>
+</head>
+<body>
+    <section class="attribution">
+  <div class="card">
+    <img src="images/image-equilibrium.jpg" alt="">
+  </div>
+  <div class="name">
+    Equilibrium #3429
+  </div>
+    <div class="para">
+       Our Equilibrium collection promotes balance and calm.
+    </div>
+      <div class="tag">
+        <div class="one">
+          <img src="images/icon-ethereum.svg" alt=""> 0.041 ETH
+        </div> 
+        <div>
+          <img src="images/icon-clock.svg" alt=""> 3 days left
+        </div>
+        </div>
+         
+      
+        <div class="creation">
+         <img class="avatar" src="images/image-avatar.png" alt=""> 
+         <div class="two">
+           <span>Creation of</span>  Jules Wyvern
+         </div> 
+        </div>
+</section>
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Shafiy Ahmed</a>. -->
+  </div>
+</body>
+</html>
